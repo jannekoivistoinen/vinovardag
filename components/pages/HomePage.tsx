@@ -24,6 +24,7 @@ interface HomePageProps {
 
 export default async function HomePage({ locale }: HomePageProps) {
   const t = await getTranslations("page.homepage");
+  const alt = await getTranslations("imageAlt");
 
   const cards = t.raw("cards.items") as CardItem[];
   const contactPath =
@@ -64,7 +65,7 @@ export default async function HomePage({ locale }: HomePageProps) {
         <div className="mb-3 md:mb-6 w-full">
           <Image
             src={images.vinovardagHero}
-            alt="Guests enjoying a Vinovardag wine experience in Swedish Lapland"
+            alt={alt("vinovardagHero")}
             className="w-full h-full object-cover aspect-square md:aspect-video"
             quality={IMAGE_QUALITY}
             sizes="(min-width: 1540px) 1440px, calc(100vw - 3rem)"

@@ -41,6 +41,14 @@
         {
           "question": "What is your location?",
           "answer": "We are located in Kiruna, Sweden, the northernmost city in Swedish Lapland. Situated 145 km north of the Arctic Circle, Kiruna offers a magical setting with the northern lights in winter and the midnight sun in summer. Our location provides the perfect backdrop for exceptional wine experiences surrounded by Lapland's pristine wilderness and stunning natural beauty."
+        },
+        {
+          "question": "How long do the experiences last and how many guests can join?",
+          "answer": "The Nordic wine tasting takes about 1.5 hours for 2–8 guests, Heartfelt Arctic Dining about 2.5 hours for 2–6 guests and the Swedish fika about 1.5 hours for 2–8 guests. All experiences are private and arranged on request."
+        },
+        {
+          "question": "Where do the experiences take place?",
+          "answer": "In our family home in Kiruna's historic Old Town, a house built in 1914. The wine tasting can also be arranged outdoors in nature, by the fire in a traditional Lappish teepee."
         }
       ]
     },
@@ -130,8 +138,8 @@
         ]
       },
       "hero": {
-        "title": "# Discover the art of wine with Vinovardag",
-        "ingress": "Ready to explore the world of wine like never before? With Vinovardag, each sip becomes a story and every experience is crafted to delight. Book your journey into the unique wine culture of the Nordics today!",
+        "title": "# Wine tastings and Arctic dining with a sommelier in Kiruna",
+        "ingress": "Private wine tastings, home-cooked Arctic dinners and Swedish fika in Kiruna, Swedish Lapland, hosted by certified sommelier Hanna Karkea in her family's 1914 home in Old Kiruna or outdoors by the fire. For small groups, arranged on request.",
         "ctaPrimary": "Get in touch",
         "ctaSecondary": "View services"
       },
@@ -147,7 +155,7 @@
               "Seasonal food pairings"
             ],
             "imageKey": "vinovardagOutdoor",
-            "altText": "Outdoor culinary experience in Swedish Lapland"
+            "altText": "A bottle of white wine on a wooden board outdoors in a Lapland birch forest"
           },
           {
             "title": "### Customised culinary journeys",
@@ -159,7 +167,7 @@
               "Private dining experiences, for example Swedish crayfish party (kräftskiva), surströmming tasting, afternoon tea with smörgåstårta"
             ],
             "imageKey": "vinovardagCulinaryJourneys",
-            "altText": "Customised culinary journey at Vinovardag"
+            "altText": "Red wine and a glass by candlelight on a dinner table"
           },
           {
             "title": "### Exquisite wine tastings",
@@ -170,7 +178,7 @@
               "Alcohol-free alternatives available"
             ],
             "imageKey": "vinovardagWinetastings",
-            "altText": "Nordic wine tasting at Vinovardag in Kiruna"
+            "altText": "Bottles of Riesling and red wine with tasting cups on a wooden table"
           },
           {
             "title": "### Arctic Home Invitations in Old Kiruna",
@@ -181,14 +189,14 @@
               "Authentic Swedish fika"
             ],
             "imageKey": "vinovardagHero",
-            "altText": "Arctic Home Invitations in Old Kiruna"
+            "altText": "A bottle of wine and wooden kuksa cups in the snow in Swedish Lapland"
           }
         ]
       }
     },
     "about": {
       "metadata": {
-        "title": "Hanna Karkea – Sommelier in Kiruna, Swedish Lapland",
+        "title": "Hanna Karkea – Sommelier in Kiruna, Lapland",
         "description": "Meet Hanna Karkea, WSET Level 3 sommelier and top graduate of the Scandinavian Wine Academy, hosting wine and food experiences in Kiruna, Swedish Lapland.",
         "keywords": [
           "wine experiences",
@@ -230,6 +238,7 @@
         "buttonText": "Send a message"
       },
       "contact": {
+        "sectionTitle": "Contact and booking",
         "title": "### Contact information",
         "info": "Hjalmar Lundbohmsvägen 74A\n\n98139 Kiruna\n\nSweden",
         "formTitle": "### Send a message",
@@ -264,17 +273,6 @@
         "time": "Time",
         "duration": "Duration"
       },
-      "sliderImages": [
-        {
-          "alt": "Nordic wine tasting at Vinovardag"
-        },
-        {
-          "alt": "Heartfelt Arctic Dining at Vinovardag"
-        },
-        {
-          "alt": "Vinovardag home in Kiruna"
-        }
-      ],
       "metadata": {
         "title": "Private Wine Tastings & Arctic Dining in Kiruna",
         "description": "Nordic wine tasting, Arctic home dining and Swedish fika in our 1914 family home in Kiruna's Old Town, hosted by a certified sommelier. 2–8 guests.",
@@ -302,7 +300,7 @@
               "title": "### Nordic Wine Tasting: A Sommelier's Selection",
               "description": "Discover the surprising world of cool-climate viticulture and Nordic flavors. This intimate session strips away the pretense of formal tasting and replaces it with genuine conversation and expert insight.\n\nYou will enjoy a carefully selected journey through high-quality wines with a focus on how they harmonize with the subarctic environment. Each glass is accompanied by hand-picked light snacks inspired by the local larder. The vibe is warm and relaxed. Alcohol-free alternatives available. Possible to arrange outdoors in nature.",
               "imageKey": "vinovardagWinetastings",
-              "altText": "Nordic wine tasting at Vinovardag in Kiruna",
+              "altText": "Bottles of Riesling and red wine with tasting cups on a wooden table",
               "details": {
                 "type": "Private activity on request",
                 "duration": "About 1.5 hours",
@@ -313,7 +311,7 @@
               "title": "### Heartfelt Arctic Dining",
               "description": "Escape the traditional restaurant setting for a seat at our private family table. More than just a meal, this is an invitation into the heart of Arctic living.\n\nOur cooking is honest and seasonal, featuring vegetarian creations sourced from the forest or our backyard alongside traditional staples like rich reindeer stew or fresh local catch. Every plate serves as a narrative of the North. On request we can design the experience around Swedish traditions—for example a Swedish crayfish party (kräftskiva), a surströmming tasting, or afternoon tea with smörgåstårta (Swedish sandwich cake). Alcohol-free alternatives available.",
               "imageKey": "vinovardagOutdoor",
-              "altText": "Heartfelt Arctic Dining at Vinovardag in Kiruna",
+              "altText": "A bottle of white wine on a wooden board outdoors in a Lapland birch forest",
               "details": {
                 "type": "Private activity on request",
                 "duration": "About 2.5 hours",
@@ -324,7 +322,7 @@
               "title": "### Authentic Swedish Fika: Coffee and Conversation",
               "description": "Step in from the Arctic chill for a tradition that defines Swedish culture. Fika is more than a coffee break; it is a moment to slow down and connect.\n\nEnjoy a spread of home-baked delicacies ranging from classic cinnamon buns to cakes featuring berries foraged from the surrounding forests. We serve high-quality coffee or tea in the heart of a living and breathing family home where you can learn about life 145 kilometers north of the Arctic Circle.",
               "imageKey": "vinovardagHero",
-              "altText": "Authentic Swedish Fika at Vinovardag in Kiruna",
+              "altText": "A bottle of wine and wooden kuksa cups in the snow in Swedish Lapland",
               "details": {
                 "type": "Private activity on request",
                 "duration": "About 1.5 hours",
@@ -335,5 +333,14 @@
         }
       }
     }
+  },
+  "imageAlt": {
+    "vinovardagHero": "A bottle of wine and wooden kuksa cups in the snow in Swedish Lapland",
+    "vinovardagCulinaryJourneys": "Red wine and a glass by candlelight on a dinner table",
+    "vinovardagOutdoor": "A bottle of white wine on a wooden board outdoors in a Lapland birch forest",
+    "vinovardagWinetastings": "Bottles of Riesling and red wine with tasting cups on a wooden table",
+    "hannaKarkea": "Sommelier Hanna Karkea raising a glass of red wine outdoors in Lapland",
+    "peopleImage": "Guests at a long table during a Vinovardag wine tasting",
+    "terminalImage": "Glasses of white wine on a table"
   }
 }

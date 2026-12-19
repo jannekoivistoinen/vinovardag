@@ -182,6 +182,7 @@ export default async function ServicesPage({ locale }: ServicesPageProps) {
           </Button>
         </div>
 
+        <h2 className="sr-only">{servicesSection.privateServices.title}</h2>
         <ActivityGrid
           services={servicesSection.privateServices.service}
           requestViaEmail={requestViaEmail}

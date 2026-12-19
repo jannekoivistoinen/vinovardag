@@ -84,7 +84,6 @@ export default async function Page({ params }: Props) {
     description: aboutTranslations("bio"),
     url: canonicalUrl,
     image: `${baseUrl}/images/vinovardag-hanna-karkea.jpg`,
-    nationality: { "@type": "Country", name: "Finland" },
     alumniOf: {
       "@type": "EducationalOrganization",
       name: "Scandinavian Wine Academy",
@@ -110,7 +109,7 @@ export default async function Page({ params }: Props) {
         },
       },
     ],
-    knowsLanguage: ["en", "sv", "fi"],
+    knowsLanguage: ["en", "sv"],
     knowsAbout: [
       "wine",
       "sommelier",

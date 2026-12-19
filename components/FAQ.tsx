@@ -56,6 +56,7 @@ const FAQItem = ({
 export function FAQ({}: FAQProps) {
   const [openIndices, setOpenIndices] = useState<Set<number>>(new Set([0]));
   const t = useTranslations("component.faq");
+  const alt = useTranslations("imageAlt");
 
   const items = t.raw("items") as Array<{
     question: string;
@@ -75,7 +76,7 @@ export function FAQ({}: FAQProps) {
       <div className="container">
         <Image
           src={images.peopleImage}
-          alt="Guests gathered at a Vinovardag event"
+          alt={alt("peopleImage")}
           className="w-full h-full object-cover aspect-[3/2] lg:aspect-[3/1] mb-8 lg:mb-16"
           quality={IMAGE_QUALITY}
           sizes="(min-width: 1540px) 1440px, calc(100vw - 3rem)"

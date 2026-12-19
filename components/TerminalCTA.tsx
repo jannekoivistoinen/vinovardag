@@ -9,6 +9,7 @@ import { SITE_CONFIG, IMAGE_QUALITY } from "@/lib/constants";
 export function TerminalCTA() {
   const t = useTranslations("component.terminalCTA");
   const locale = useLocale();
+  const alt = useTranslations("imageAlt");
 
   return (
     <div id="terminalCTA" className="container mb-6">
@@ -33,7 +34,7 @@ export function TerminalCTA() {
         <div className="order-1 lg:order-2 lg:w-1/2">
           <Image
             src={images.terminalImage}
-            alt="Wine and dining setup prepared for a Vinovardag tasting"
+            alt={alt("terminalImage")}
             className="w-full h-full object-cover aspect-[3/2] lg:aspect-square"
             quality={IMAGE_QUALITY}
             sizes="(min-width: 1024px) 50vw, 100vw"

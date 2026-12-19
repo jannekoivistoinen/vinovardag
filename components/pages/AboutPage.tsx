@@ -14,6 +14,7 @@ interface AboutPageProps {
 
 export default async function AboutPage({ locale }: AboutPageProps) {
   const t = await getTranslations("page.about");
+  const alt = await getTranslations("imageAlt");
   const hanna = images.hannaKarkea;
 
   return (
@@ -53,7 +54,7 @@ export default async function AboutPage({ locale }: AboutPageProps) {
           <div className="md:sticky md:top-[100px] md:self-start">
             <Image
               src={hanna}
-              alt="Hanna Karkea"
+              alt={alt("hannaKarkea")}
               className="w-full h-auto object-cover aspect-[4/5]"
               style={{ maxWidth: hanna.width }}
               quality={IMAGE_QUALITY}
