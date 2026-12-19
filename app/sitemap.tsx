@@ -2,6 +2,7 @@ import { execSync } from "node:child_process";
 import type { MetadataRoute } from "next";
 import { COMPANY_METADATA } from "@/lib/constants";
 import { routing } from "@/i18n/routing";
+import { entityMapUrl } from "@/lib/entitymap/site";
 
 type PathConfig = {
   en: string;
@@ -107,6 +108,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     });
   });
+
+  // Entity maps: the site's facts with source quotes (EntityMap v1.0)
+  for (const locale of ["en", "sv"] as const) {
+    entries.push({
+      url: entityMapUrl(locale, "html"),
+      lastModified: homeLastMod,
+      changeFrequency: "monthly",
+      priority: 0.5,
+      alternates: {
+        languages: { en: entityMapUrl("en", "html"), sv: entityMapUrl("sv", "html") },
+      },
+    });
+  }
 
   return entries;
 }

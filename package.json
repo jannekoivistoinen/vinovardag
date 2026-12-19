@@ -6,7 +6,8 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "check:entitymap": "node scripts/check-entitymap.mjs"
   },
   "dependencies": {
     "@awesome.me/kit-b2cb81c624": "^1.0.6",
