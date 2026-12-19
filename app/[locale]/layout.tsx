@@ -10,6 +10,7 @@ import { SITE_CONFIG } from "@/lib/constants";
 import { Metadata } from "next";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import JsonLd from "@/components/JsonLd";
+import { entityMapUrl } from "@/lib/entitymap/site";
 import { GoogleAnalytics } from "@next/third-parties/google";
 
 const haskoy = localFont({
@@ -232,6 +233,11 @@ export default async function LocaleLayout({
       className={`${haskoy.variable} ${cabinetGrotesk.variable}`}
     >
       <head>
+        <link
+          rel="entitymap"
+          type="application/json"
+          href={entityMapUrl(locale === "sv" ? "sv" : "en", "json")}
+        />
         <JsonLd data={organizationSchema} />
         <JsonLd data={webSiteSchema} />
         <JsonLd data={localBusinessSchema} />

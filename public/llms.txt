@@ -1,0 +1,33 @@
+# Vinovardag
+
+> Vinovardag hosts sommelier-led wine and food experiences in Kiruna, Swedish Lapland, 145 km north of the Arctic Circle. The host is certified sommelier Hanna Karkea (WSET Level 3, top graduate of the Scandinavian Wine Academy in Stockholm), originally from Finnish Lapland. Experiences take place in the family's private home in Old Kiruna, built in 1914, and are for private guests, travellers and companies.
+
+The site is in English (/en, default) and Swedish (/sv). All experiences are private and arranged on request; there are no fixed public prices on the site.
+
+- Nordic Wine Tasting: A Sommelier's Selection: about 1.5 hours, 2–8 guests; cool-climate and Nordic wines with light local snacks, can be arranged outdoors
+- Heartfelt Arctic Dining: about 2.5 hours, 2–6 guests; seasonal home cooking at the family table, Swedish traditions such as a crayfish party on request
+- Authentic Swedish Fika: about 1.5 hours, 2–8 guests; home-baked buns and cakes with coffee or tea
+- Alcohol-free alternatives are available for every experience; vegetarian dishes and dietary needs are catered for when mentioned in advance
+- Booking: email or the contact form, with the experience, preferred dates, number of guests and dietary needs
+
+Contact: hello@vinovardag.com · Hjalmar Lundbohmsvägen 74A, 98139 Kiruna, Sweden · Instagram: https://instagram.com/vinovardag
+
+## Facts
+
+- [Entity map](https://www.vinovardag.com/entitymap.html): every key fact about Vinovardag (who and where, experiences, booking and options, credentials, partners) defined once with a source quote, in EntityMap v1.0 format
+- [entitymap.json](https://www.vinovardag.com/entitymap.json): the same facts as JSON
+- [Entity map på svenska](https://www.vinovardag.com/entitymap-sv.html) and [entitymap-sv.json](https://www.vinovardag.com/entitymap-sv.json)
+
+## Pages
+
+- [Home](https://www.vinovardag.com/en): introduction, experiences, recommendations and frequently asked questions
+- [Services](https://www.vinovardag.com/en/services): the three private experiences with duration and group size
+- [About](https://www.vinovardag.com/en/about): Hanna Karkea's background, training and values
+- [Contact](https://www.vinovardag.com/en/contact): address and booking form
+
+## På svenska
+
+- [Startsida](https://www.vinovardag.com/sv)
+- [Tjänster](https://www.vinovardag.com/sv/tjanster)
+- [Om oss](https://www.vinovardag.com/sv/om-oss)
+- [Kontakt](https://www.vinovardag.com/sv/kontakt)
