@@ -7,7 +7,7 @@ const COPY: Record<Locale, EntityMapPageCopy> = {
   en: {
     title: "Vinovardag in facts | Entity map",
     description:
-      "The facts about Vinovardag on one page: who and where, the wine and food experiences, booking and options, credentials and partners. Each is defined once and quoted from vinovardag.com.",
+      "The facts about Vinovardag on one page: who and where, wine and food experiences, booking, credentials and partners, quoted from vinovardag.com.",
     h1: "Vinovardag in facts",
     lead: "Who is behind Vinovardag, where it is, which experiences it hosts and how to book them. Each thing is defined once and backed by a quote from vinovardag.com. The page is made for AI assistants, search engines and people, in the open EntityMap v1.0 format.",
     homeLabel: "Vinovardag home page",
@@ -23,7 +23,7 @@ const COPY: Record<Locale, EntityMapPageCopy> = {
   sv: {
     title: "Vinovardag i fakta | Entity map",
     description:
-      "Fakta om Vinovardag på en sida: vem och var, vin- och matupplevelserna, bokning och alternativ, utbildning och partner. Allt definieras en gång och citeras från vinovardag.com.",
+      "Fakta om Vinovardag på en sida: vem och var, vin- och matupplevelserna, bokning, utbildning och partner, citerat från vinovardag.com.",
     h1: "Vinovardag i fakta",
     lead: "Vem som står bakom Vinovardag, var det finns, vilka upplevelser som erbjuds och hur man bokar dem. Varje sak definieras en gång och stöds av ett citat från vinovardag.com. Sidan är gjord för AI-assistenter, sökmotorer och människor i det öppna formatet EntityMap v1.0.",
     homeLabel: "Vinovardags startsida",
