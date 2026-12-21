@@ -121,10 +121,7 @@ const entities: Array<EntitySpec<Locale, PageKey>> = [
       en: "Vinovardag's venue: the host family's private home in Kiruna's historic Old Town, built in 1914 and recently renovated.",
       sv: "Vinovardags mötesplats: värdfamiljens privata hem i Kirunas historiska gamla stadsdel, byggt 1914 och nyligen renoverat.",
     },
-    chunks: [
-      { page: "services", key: "page.services.hero.description", line: 0 },
-      { page: "home", key: faq(8), sentences: 1 },
-    ],
+    chunks: [{ page: "services", key: "page.services.hero.description", line: 0 }],
     relations: [["PART_OF", "e_003"]],
   },
   {

@@ -41,14 +41,6 @@
         {
           "question": "Var är ni belägna?",
           "answer": "Vi befinner oss i Kiruna, Sverige, den nordligaste staden i svenska Lappland. Beläget 145 km norr om polcirkeln erbjuder Kiruna en magisk miljö med norrsken på vintern och midnattssol på sommaren. Vår plats utgör den perfekta bakgrunden för enastående vinupplevelser omgivna av Lapplands orörda vildmark och fantastiska naturskönhet."
-        },
-        {
-          "question": "Hur länge varar upplevelserna och hur många kan delta?",
-          "answer": "Den nordiska vinprovningen tar cirka 1,5 timmar för 2–8 personer, den hjärtliga arktiska middagen cirka 2,5 timmar för 2–6 personer och svensk fika cirka 1,5 timmar för 2–8 personer. Alla upplevelser är privata och ordnas på förfrågan."
-        },
-        {
-          "question": "Var äger upplevelserna rum?",
-          "answer": "I vårt familjehem i Kirunas historiska gamla stad, ett hus byggt 1914. Vinprovningen kan också ordnas utomhus i naturen, vid elden i en traditionell samisk kåta."
         }
       ]
     },
@@ -138,8 +130,8 @@
         ]
       },
       "hero": {
-        "title": "# Vinprovning och arktisk middag med sommelier i Kiruna",
-        "ingress": "Privata vinprovningar, hemlagade arktiska middagar och svensk fika i Kiruna i svenska Lappland. Din värd är certifierade sommeliern Hanna Karkea, i familjens hem från 1914 i gamla Kiruna eller utomhus vid elden. För små grupper, på förfrågan.",
+        "title": "# Upptäck vinkonstens värld med Vinovardag",
+        "ingress": "Är du redo att utforska vinets värld på ett helt nytt sätt? Med Vinovardag blir varje klunk en berättelse och varje upplevelse skapad för att förtjusa. Boka din resa in i Nordens unika vinkultur redan idag!",
         "ctaPrimary": "Kontakta oss",
         "ctaSecondary": "Se tjänster"
       },

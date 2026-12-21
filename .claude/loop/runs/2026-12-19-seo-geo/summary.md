@@ -24,3 +24,6 @@ What blocked: Lars (tour operators) on both versions. The site lists no inclusio
 **The one fix that helps most:** a short "What's included" line per experience on the services page, written by Hanna (copy owner).
 
 Other notes for the copy owner: the home cards name "Outdoor culinary experiences" and "Customised culinary journeys", but the services page has no matching entries; larger parties than 6–8 are not addressed; no prices.
+
+## Update 2026-12-21
+Janne asked for technical SEO/GEO only, with no changes to the site's visible content. Reverted: the home h1 and intro and the two new FAQ items (EN + SV). Kept: alt texts, metadata title, structured data, hidden h2s for heading order. The test results above for the home intro and the guest-count FAQ therefore no longer apply. The remaining changes are trivial in user-test terms (alt text, metadata), so no new test is needed.

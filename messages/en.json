@@ -41,14 +41,6 @@
         {
           "question": "What is your location?",
           "answer": "We are located in Kiruna, Sweden, the northernmost city in Swedish Lapland. Situated 145 km north of the Arctic Circle, Kiruna offers a magical setting with the northern lights in winter and the midnight sun in summer. Our location provides the perfect backdrop for exceptional wine experiences surrounded by Lapland's pristine wilderness and stunning natural beauty."
-        },
-        {
-          "question": "How long do the experiences last and how many guests can join?",
-          "answer": "The Nordic wine tasting takes about 1.5 hours for 2–8 guests, Heartfelt Arctic Dining about 2.5 hours for 2–6 guests and the Swedish fika about 1.5 hours for 2–8 guests. All experiences are private and arranged on request."
-        },
-        {
-          "question": "Where do the experiences take place?",
-          "answer": "In our family home in Kiruna's historic Old Town, a house built in 1914. The wine tasting can also be arranged outdoors in nature, by the fire in a traditional Lappish teepee."
         }
       ]
     },
@@ -138,8 +130,8 @@
         ]
       },
       "hero": {
-        "title": "# Wine tastings and Arctic dining with a sommelier in Kiruna",
-        "ingress": "Private wine tastings, home-cooked Arctic dinners and Swedish fika in Kiruna, Swedish Lapland, hosted by certified sommelier Hanna Karkea in her family's 1914 home in Old Kiruna or outdoors by the fire. For small groups, arranged on request.",
+        "title": "# Discover the art of wine with Vinovardag",
+        "ingress": "Ready to explore the world of wine like never before? With Vinovardag, each sip becomes a story and every experience is crafted to delight. Book your journey into the unique wine culture of the Nordics today!",
         "ctaPrimary": "Get in touch",
         "ctaSecondary": "View services"
       },
