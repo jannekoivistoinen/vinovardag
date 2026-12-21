@@ -5,7 +5,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useLocale } from "next-intl";
 import { useRouter } from "next/navigation";
-import { AnimatePresence } from "motion/react";
 import dynamic from "next/dynamic";
 import { Button } from "@/components/ui/button";
 import { COMPANY_METADATA } from "@/lib/constants";
@@ -19,6 +18,11 @@ const MobileNavigation = dynamic(() => import("./MobileNavigation"), {
 
 export default function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  // Load the mobile menu chunk only once the menu has been opened
+  const [mobileMenuLoaded, setMobileMenuLoaded] = useState(false);
+  useEffect(() => {
+    if (mobileMenuOpen) setMobileMenuLoaded(true);
+  }, [mobileMenuOpen]);
   const [isScrolled, setIsScrolled] = useState(false);
   const pathname = usePathname();
   const [openMobileSubmenu, setOpenMobileSubmenu] = useState<string | null>(
@@ -138,19 +142,17 @@ export default function Navigation() {
         />
 
         {/* Mobile menu */}
-        <AnimatePresence>
-          {mobileMenuOpen && (
-            <MobileNavigation
-              mobileMenuOpen={mobileMenuOpen}
-              setMobileMenuOpen={setMobileMenuOpen}
-              openMobileSubmenu={openMobileSubmenu}
-              toggleMobileSubmenu={toggleMobileSubmenu}
-              pathname={pathname}
-              locale={locale}
-              router={router}
-            />
-          )}
-        </AnimatePresence>
+        {(mobileMenuOpen || mobileMenuLoaded) && (
+          <MobileNavigation
+            mobileMenuOpen={mobileMenuOpen}
+            setMobileMenuOpen={setMobileMenuOpen}
+            openMobileSubmenu={openMobileSubmenu}
+            toggleMobileSubmenu={toggleMobileSubmenu}
+            pathname={pathname}
+            locale={locale}
+            router={router}
+          />
+        )}
       </nav>
     </div>
   );
