@@ -7,8 +7,7 @@
     },
     "footer": {
       "copyright": "© 2025 Vinovardag & Outdoor North 67°",
-      "instagram": "Följ Vinovardag på Instagram",
-      "terms": "Villkor"
+      "instagram": "Följ Vinovardag på Instagram"
     },
     "faq": {
       "title": "## Vanliga frågor",
@@ -235,27 +234,6 @@
         "info": "Hjalmar Lundbohmsvägen 74A\n\n981 39 Kiruna\n\nSverige",
         "formTitle": "### Skicka ett meddelande",
         "email": "E-post: hello@vinovardag.com"
-      }
-    },
-    "terms": {
-      "metadata": {
-        "title": "Villkor",
-        "description": "Villkor för Vinovardags vinupplevelser och tjänster i svenska Lappland.",
-        "keywords": [
-          "villkor",
-          "Vinovardag",
-          "vinupplevelser",
-          "svenska Lappland"
-        ]
-      },
-      "hero": {
-        "title": "# Villkor",
-        "description": "Vänligen läs dessa villkor noggrant innan du bokar eller använder våra tjänster.",
-        "buttonText": "Ladda ned PDF"
-      },
-      "terms": {
-        "title": "## Villkor",
-        "description": "Fullständig text för villkor placeras här."
       }
     },
     "services": {

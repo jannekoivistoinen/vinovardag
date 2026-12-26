@@ -42,10 +42,6 @@ export const SITE_CONFIG = {
         en: "contact",
         sv: "kontakt",
       },
-      terms: {
-        en: "terms",
-        sv: "villkor",
-      },
     },
     // Language switcher visibility settings
     languageSwitcher: {

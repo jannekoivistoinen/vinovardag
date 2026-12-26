@@ -7,8 +7,7 @@
     },
     "footer": {
       "copyright": "© 2025 Vinovardag & Outdoor North 67°",
-      "instagram": "Follow Vinovardag on Instagram",
-      "terms": "Terms & Conditions"
+      "instagram": "Follow Vinovardag on Instagram"
     },
     "faq": {
       "title": "## Frequently asked questions",
@@ -235,27 +234,6 @@
         "info": "Hjalmar Lundbohmsvägen 74A\n\n98139 Kiruna\n\nSweden",
         "formTitle": "### Send a message",
         "email": "Email: hello@vinovardag.com"
-      }
-    },
-    "terms": {
-      "metadata": {
-        "title": "Terms & Conditions",
-        "description": "Terms and conditions for Vinovardag wine experiences and services in Swedish Lapland.",
-        "keywords": [
-          "terms and conditions",
-          "Vinovardag",
-          "wine experiences",
-          "Swedish Lapland"
-        ]
-      },
-      "hero": {
-        "title": "# Terms & Conditions",
-        "description": "Please read these terms and conditions carefully before booking or using our services.",
-        "buttonText": "Download PDF"
-      },
-      "terms": {
-        "title": "## Terms & Conditions",
-        "description": "Full terms and conditions text goes here."
       }
     },
     "services": {
