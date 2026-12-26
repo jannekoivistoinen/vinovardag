@@ -17,6 +17,7 @@ export default async function ContactPage() {
           </MarkdownText>
         </div>
 
+        <h2 className="sr-only">{t("contact.sectionTitle")}</h2>
         <div className="contact-layout grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-24 pt-12">
           <div>
             <MarkdownText className="mb-3 md:mb-6">

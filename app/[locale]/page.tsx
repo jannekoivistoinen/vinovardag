@@ -63,6 +63,10 @@ export default async function Page({ params }: Props) {
     ? COMPANY_METADATA.url.slice(0, -1)
     : COMPANY_METADATA.url;
   const canonicalUrl = `${baseUrl}/${locale}`;
+  const t = await getTranslations({
+    locale,
+    namespace: "page.homepage.metadata",
+  });
   const faqTranslations = await getTranslations({
     locale,
     namespace: "component.faq",
@@ -91,7 +95,7 @@ export default async function Page({ params }: Props) {
     "@type": "WebPage",
     "@id": `${canonicalUrl}#webpage`,
     url: canonicalUrl,
-    name: `${COMPANY_METADATA.name} | Premium Wine Experiences in Swedish Lapland`,
+    name: t("title"),
     inLanguage: locale,
     isPartOf: { "@id": `${baseUrl}/#website` },
     about: { "@id": `${baseUrl}/#organization` },

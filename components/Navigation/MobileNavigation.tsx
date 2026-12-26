@@ -43,7 +43,17 @@ type MobileNavigationProps = {
   router: AppRouterInstance;
 };
 
-export default function MobileNavigation({
+// AnimatePresence lives here (not in Navigation) so the motion library is only loaded
+// with this lazily imported chunk, after the visitor first opens the menu.
+export default function MobileNavigation(props: MobileNavigationProps) {
+  return (
+    <AnimatePresence>
+      {props.mobileMenuOpen && <MobileMenuPanel key="mobile-menu" {...props} />}
+    </AnimatePresence>
+  );
+}
+
+function MobileMenuPanel({
   mobileMenuOpen,
   setMobileMenuOpen,
   openMobileSubmenu,

@@ -29,9 +29,6 @@ const Footer = () => {
               {t("instagram")}
             </Link>
           </div>
-          {/* <div>
-            <Link href="/terms">{t("terms")}</Link>
-          </div> */}
         </div>
       </footer>
     </>

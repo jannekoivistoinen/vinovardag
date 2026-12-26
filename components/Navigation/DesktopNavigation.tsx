@@ -1,7 +1,6 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { motion } from "motion/react";
 import { ChevronDown } from "lucide-react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
@@ -63,9 +62,9 @@ export default function DesktopNavigation({
                 >
                   <span className={desktopPopoverTriggerStyles}>
                     {localeData.name}
-                    <motion.div className="transition-transform duration-200 group-data-[state=open]:rotate-180">
+                    <div className="transition-transform duration-200 group-data-[state=open]:rotate-180">
                       <ChevronDown className="h-4 w-4" />
-                    </motion.div>
+                    </div>
                   </span>
                 </PopoverTrigger>
                 <PopoverContent

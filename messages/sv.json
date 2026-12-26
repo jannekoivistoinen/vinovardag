@@ -7,8 +7,7 @@
     },
     "footer": {
       "copyright": "© 2025 Vinovardag & Outdoor North 67°",
-      "instagram": "Följ Vinovardag på Instagram",
-      "terms": "Villkor"
+      "instagram": "Följ Vinovardag på Instagram"
     },
     "faq": {
       "title": "## Vanliga frågor",
@@ -147,7 +146,7 @@
               "Säsongsbetonade matparningar"
             ],
             "imageKey": "vinovardagOutdoor",
-            "altText": "Mat- och vinupplevelse utomhus i svenska Lappland"
+            "altText": "En flaska vitt vin på en träbricka ute i en lappländsk björkskog"
           },
           {
             "title": "### Skräddarsydda kulinariska resor",
@@ -159,7 +158,7 @@
               "Privata middagsupplevelser, till exempel kräftskiva, surströmmingsprovning, eftermiddagste med smörgåstårta"
             ],
             "imageKey": "vinovardagCulinaryJourneys",
-            "altText": "Skräddarsydd kulinarisk resa hos Vinovardag"
+            "altText": "Rött vin och ett glas i levande ljus på ett middagsbord"
           },
           {
             "title": "### Exklusiva vinprovningar",
@@ -170,7 +169,7 @@
               "Alkoholfria alternativ finns"
             ],
             "imageKey": "vinovardagWinetastings",
-            "altText": "Nordisk vinprovning hos Vinovardag i Kiruna"
+            "altText": "Flaskor med riesling och rött vin och provningsmuggar på ett träbord"
           },
           {
             "title": "### Arktiska heminvitationer i gamla Kiruna",
@@ -181,14 +180,14 @@
               "Äkta svensk fika"
             ],
             "imageKey": "vinovardagHero",
-            "altText": "Arktiska heminvitationer i gamla Kiruna"
+            "altText": "En vinflaska och kåsor av trä i snön i svenska Lappland"
           }
         ]
       }
     },
     "about": {
       "metadata": {
-        "title": "Hanna Karkea – sommelier i Kiruna, svenska Lappland",
+        "title": "Hanna Karkea – sommelier i Kiruna, Lappland",
         "description": "Möt Hanna Karkea, sommelier med WSET Level 3 och bäst i klassen vid Scandinavian Wine Academy, som skapar vin- och matupplevelser i Kiruna.",
         "keywords": [
           "vinupplevelser",
@@ -230,31 +229,11 @@
         "buttonText": "Skicka ett meddelande"
       },
       "contact": {
+        "sectionTitle": "Kontakt och bokning",
         "title": "### Kontaktinformation",
         "info": "Hjalmar Lundbohmsvägen 74A\n\n981 39 Kiruna\n\nSverige",
         "formTitle": "### Skicka ett meddelande",
         "email": "E-post: hello@vinovardag.com"
-      }
-    },
-    "terms": {
-      "metadata": {
-        "title": "Villkor",
-        "description": "Villkor för Vinovardags vinupplevelser och tjänster i svenska Lappland.",
-        "keywords": [
-          "villkor",
-          "Vinovardag",
-          "vinupplevelser",
-          "svenska Lappland"
-        ]
-      },
-      "hero": {
-        "title": "# Villkor",
-        "description": "Vänligen läs dessa villkor noggrant innan du bokar eller använder våra tjänster.",
-        "buttonText": "Ladda ned PDF"
-      },
-      "terms": {
-        "title": "## Villkor",
-        "description": "Fullständig text för villkor placeras här."
       }
     },
     "services": {
@@ -264,17 +243,6 @@
         "time": "Tid",
         "duration": "Längd"
       },
-      "sliderImages": [
-        {
-          "alt": "Nordisk vinprovning hos Vinovardag"
-        },
-        {
-          "alt": "Hjärtlig arktisk middag hos Vinovardag"
-        },
-        {
-          "alt": "Vinovardag hem i Kiruna"
-        }
-      ],
       "metadata": {
         "title": "Privat vinprovning och arktisk middag i Kiruna",
         "description": "Nordisk vinprovning, arktisk middag och svensk fika i vårt familjehem från 1914 i gamla Kiruna, med certifierad sommelier som värd. 2–8 personer.",
@@ -302,7 +270,7 @@
               "title": "### Nordisk vinprovning: En sommeliers urval",
               "description": "Upptäck den överraskande världen av vinodling i svalt klimat och nordiska smaker. Denna intima stund slopar det formella i en klassisk provning och ersätter den med genuint samtal och expertinsikt.\n\nDu får en noga utvald provning av högkvalitativa viner med fokus på hur de harmoniserar med den subarktiska miljön. Till varje glas serveras handplockade, lätta tilltugg inspirerade av det lokala skafferiet. Stämningen är varm och avslappnad. Alkoholfria alternativ finns. Möjligt att arrangera utomhus i naturen.",
               "imageKey": "vinovardagWinetastings",
-              "altText": "Nordisk vinprovning hos Vinovardag i Kiruna",
+              "altText": "Flaskor med riesling och rött vin och provningsmuggar på ett träbord",
               "details": {
                 "type": "Privat aktivitet på begäran",
                 "duration": "ca 1,5 timmar",
@@ -313,7 +281,7 @@
               "title": "### Hjärtlig arktisk middag",
               "description": "Byt restaurangmiljön mot en plats vid vårt privata familjebord. Mer än bara en måltid är detta en inbjudan in i hjärtat av det arktiska livet.\n\nVår matlagning är ärlig och säsongsbetonad, med vegetariska rätter från skogen eller vår trädgård vid sidan av klassiker som mustig renskavsgryta eller färsk fisk från närområdet. Varje tallrik bär en berättelse om norr. På begäran kan vi utforma upplevelsen kring svenska traditioner – till exempel en kräftskiva, surströmmingsprovning eller eftermiddagste med smörgåstårta. Alkoholfria alternativ finns.",
               "imageKey": "vinovardagOutdoor",
-              "altText": "Hjärtlig arktisk middag hos Vinovardag i Kiruna",
+              "altText": "En flaska vitt vin på en träbricka ute i en lappländsk björkskog",
               "details": {
                 "type": "Privat aktivitet på begäran",
                 "duration": "ca 2,5 timmar",
@@ -324,7 +292,7 @@
               "title": "### Äkta svensk fika: Kaffe och konversation",
               "description": "Kliv in från den arktiska kylan till en tradition som format svensk kultur. Fika är mer än en kaffepaus; det är ett ögonblick att sakta ner och mötas.\n\nNjut av hembakade läckerheter från klassiska kanelbullar till kakor med bär från skogarna runt omkring. Vi serverar gott kaffe eller te i hjärtat av ett levande familjehem där du får höra om livet 145 kilometer norr om polcirkeln.",
               "imageKey": "vinovardagHero",
-              "altText": "Äkta svensk fika hos Vinovardag i Kiruna",
+              "altText": "En vinflaska och kåsor av trä i snön i svenska Lappland",
               "details": {
                 "type": "Privat aktivitet på begäran",
                 "duration": "ca 1,5 timmar",
@@ -335,5 +303,14 @@
         }
       }
     }
+  },
+  "imageAlt": {
+    "vinovardagHero": "En vinflaska och kåsor av trä i snön i svenska Lappland",
+    "vinovardagCulinaryJourneys": "Rött vin och ett glas i levande ljus på ett middagsbord",
+    "vinovardagOutdoor": "En flaska vitt vin på en träbricka ute i en lappländsk björkskog",
+    "vinovardagWinetastings": "Flaskor med riesling och rött vin och provningsmuggar på ett träbord",
+    "hannaKarkea": "Sommelier Hanna Karkea höjer ett glas rött vin ute i Lappland",
+    "peopleImage": "Gäster vid ett långbord under en vinprovning med Vinovardag",
+    "terminalImage": "Glas med vitt vin på ett bord"
   }
 }

@@ -38,3 +38,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# damngood-loop captures
+.claude/loop/runs/*/preview*.json
+.claude/loop/runs/*/production*.json
+.claude/loop/runs/*/*.png

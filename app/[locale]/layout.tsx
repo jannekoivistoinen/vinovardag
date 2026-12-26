@@ -144,7 +144,6 @@ export default async function LocaleLayout({
     image: `${BASE_URL}/og-image.jpg`,
     description: SITE_CONFIG.company.description,
     email: SITE_CONFIG.company.contact.email,
-    slogan: "Premium wine and culinary experiences in Swedish Lapland",
     foundingLocation: {
       "@type": "Place",
       name: "Kiruna, Swedish Lapland",
@@ -195,7 +194,6 @@ export default async function LocaleLayout({
       `${BASE_URL}/logo.png`,
     ],
     logo: `${BASE_URL}/logo.svg`,
-    servesCuisine: ["Nordic", "Arctic", "Swedish"],
     areaServed: {
       "@type": "City",
       name: "Kiruna",
@@ -204,16 +202,9 @@ export default async function LocaleLayout({
         name: "Swedish Lapland",
       },
     },
-    currenciesAccepted: "SEK",
-    paymentAccepted: ["Cash", "Credit Card", "Invoice"],
-    knowsLanguage: ["en", "sv", "fi"],
+    knowsLanguage: ["en", "sv"],
     hasMap:
       "https://www.google.com/maps/search/?api=1&query=Hjalmar+Lundbohmsv%C3%A4gen+74A,+98139+Kiruna,+Sweden",
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: 67.8558,
-      longitude: 20.2253,
-    },
     address: {
       "@type": "PostalAddress",
       streetAddress: "Hjalmar Lundbohmsvägen 74A",

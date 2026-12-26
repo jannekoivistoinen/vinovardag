@@ -121,13 +121,7 @@ export default async function Page({ params }: Props) {
             : `${baseUrl}/og-image.jpg`,
         provider: { "@id": `${baseUrl}/#organization` },
         areaServed: areaServedNode,
-        offers: {
-          "@type": "Offer",
-          priceCurrency: "SEK",
-          availability: "https://schema.org/InStock",
-          url: canonicalUrl,
-          seller: { "@id": `${baseUrl}/#organization` },
-        },
+        url: canonicalUrl,
       };
       return {
         "@type": "ListItem",

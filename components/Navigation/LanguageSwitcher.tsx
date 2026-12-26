@@ -1,7 +1,6 @@
 import { useLocale } from "next-intl";
 import { useRouter } from "next/navigation";
 import { usePathname } from "next/navigation";
-import { motion } from "motion/react";
 import { ChevronDown, Globe } from "lucide-react";
 import {
   Popover,
@@ -34,9 +33,9 @@ export default function LanguageSwitcher() {
         <span className={desktopPopoverTriggerStyles}>
           <Globe className="h-4 w-4 mr-1" />
           {locale.toUpperCase()}
-          <motion.div className="transition-transform duration-200 group-data-[state=open]:rotate-180">
+          <div className="transition-transform duration-200 group-data-[state=open]:rotate-180">
             <ChevronDown className="h-4 w-4" />
-          </motion.div>
+          </div>
         </span>
       </PopoverTrigger>
       <PopoverContent

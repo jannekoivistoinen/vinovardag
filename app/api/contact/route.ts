@@ -2,10 +2,18 @@ import { NextResponse } from "next/server";
 import { Resend } from "resend";
 import { validateContact } from "@/lib/contact/schema";
 import { buildContactEmail } from "@/lib/contact/email";
+import { allowSubmission, clientIp } from "@/lib/contact/rate-limit";
 
 export const runtime = "nodejs";
 
 export async function POST(req: Request) {
+  if (!allowSubmission(clientIp(req))) {
+    return NextResponse.json(
+      { ok: false, error: "Too many messages, please try again later", code: "server" },
+      { status: 429 },
+    );
+  }
+
   const {
     RESEND_API_KEY,
     CONTACT_TO_EMAIL,

@@ -1,0 +1,52 @@
+{
+ "tester": "Daniel",
+ "segment": "Organises a team event for a Stockholm company visiting Kiruna; English (Swedish native); spring",
+ "device": "desktop",
+ "tasks": [
+  {
+   "task": "Find whether Vinovardag can host a company team of 8 and whether the experience can be customised",
+   "preview": {
+    "pass": true,
+    "ended_at": "/en/services: wine tasting and fika cards show '2–8 guests'; dining '2–6'; dining text 'On request we can design the experience'; FAQ 'tailored… for private guests, travellers and companies'; FAQ 'how many guests can join' and 'customizable' present",
+    "missing": [
+     "FAQ answers for guests and customisation not visible (collapsed)",
+     "no page or wording for corporate or team events",
+     "dining max 6, so 8 only fits tasting or fika"
+    ]
+   },
+   "production": {
+    "pass": false,
+    "ended_at": "/en/services: cards show '2–8 guests' for tasting and fika, but the FAQ question 'how many guests can join' is missing on all EN pages",
+    "missing": [
+     "FAQ on group size and duration absent",
+     "customisation FAQ answer not visible (collapsed)",
+     "no corporate or team wording",
+     "dining max 6"
+    ]
+   },
+   "fix": "Keep the guest-count FAQ in production; add a team-event line stating max 8 guests on the services page.",
+   "owner": "copy"
+  },
+  {
+   "task": "Request an offer (reach the form or email)",
+   "preview": {
+    "pass": true,
+    "ended_at": "/en/contact: form (first name, last name, email, phone, message, 'Send message') and hello@vinovardag.com; reached from 'Request this experience' and 'Get in touch'",
+    "missing": [
+     "no company or group-size field; message prompt asks for guests and dates",
+     "desktop nav not shown in capture (only 'Open menu')"
+    ]
+   },
+   "production": {
+    "pass": true,
+    "ended_at": "/en/contact: same form and email; same entry links from /en/services",
+    "missing": [
+     "no company or group-size field",
+     "desktop nav not shown in capture"
+    ]
+   },
+   "fix": "Add company and group-size fields to the contact form.",
+   "owner": "code"
+  }
+ ]
+}
